@@ -1,0 +1,15 @@
+{
+  "name": "avix-demonstracao",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": "24.x" },
+  "scripts": {
+    "configurar": "node setup.js",
+    "build": "node build.js",
+    "start": "node --env-file-if-exists=.env server.js",
+    "dev": "node setup.js --first && npm run build && npm start",
+    "test": "node --test test.js"
+  },
+  "devDependencies": {"cesium": "1.138.0"}
+}
